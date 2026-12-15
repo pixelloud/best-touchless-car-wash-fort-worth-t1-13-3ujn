@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pixelloud.github.io/best-touchless-car-wash-fort-worth-t1-13-3ujn/sitemap.xml
